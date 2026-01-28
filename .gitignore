@@ -1,0 +1,74 @@
+# .gitignore for Machine Learning Project
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Data (keep structure but not large files)
+data/raw/*.csv
+data/processed/*.pkl
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Results (can regenerate)
+results/figures/*.png
+results/models/*.pkl
+results/metrics/*.csv
+results/metrics/*.xlsx
+!results/figures/.gitkeep
+!results/models/.gitkeep
+!results/metrics/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation (Markdown files)
+documentation/
+*.md
+!README.md
