@@ -150,14 +150,6 @@ Xem đầy đủ tại:
 
 ---
 
-## 📚 Documentation
-
-- **Quick Start:** [`documentation/QUICKSTART.md`](documentation/QUICKSTART.md)
-- **Project Summary:** [`documentation/PROJECT_SUMMARY.md`](documentation/PROJECT_SUMMARY.md)
-- **Colab Guide:** [`COLAB_GUIDE.md`](COLAB_GUIDE.md)
-
----
-
 ## 📄 License
 
 MIT License - See [LICENSE](LICENSE) for details
